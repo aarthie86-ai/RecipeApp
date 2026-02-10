@@ -1,0 +1,331 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Classic Pancakes",
+      "description": "Fluffy pancakes served with maple syrup.",
+      "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "breakfast",
+        "easy"
+      ],
+      "time": "20 mins",
+      "servings": 4,
+      "ingredients": [
+        "1 1/2 cups all-purpose flour",
+        "3 1/2 tsp baking powder",
+        "1 tsp salt",
+        "1 tbsp sugar",
+        "1 1/4 cups milk",
+        "1 egg",
+        "3 tbsp melted butter"
+      ],
+      "steps": [
+        "Mix dry ingredients together.",
+        "Whisk milk, egg and melted butter together.",
+        "Combine wet and dry ingredients; do not overmix.",
+        "Cook on a hot griddle and serve warm with syrup."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tomato Basil Pasta",
+      "description": "Quick pasta with fresh tomatoes and basil.",
+      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "vegetarian",
+        "quick"
+      ],
+      "time": "25 mins",
+      "servings": 2,
+      "ingredients": [
+        "200g pasta",
+        "2 cups cherry tomatoes, halved",
+        "2 cloves garlic, minced",
+        "Handful fresh basil",
+        "2 tbsp olive oil",
+        "Salt and pepper to taste"
+      ],
+      "steps": [
+        "Cook pasta according to package instructions.",
+        "Sauté garlic in olive oil, add tomatoes until softened.",
+        "Toss pasta with tomato mixture and fresh basil.",
+        "Season and serve."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Avocado Toast with Egg",
+      "description": "Creamy avocado on toasted sourdough with a fried egg.",
+      "image": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "breakfast",
+        "quick",
+        "vegetarian"
+      ],
+      "time": "10 mins",
+      "servings": 1,
+      "ingredients": [
+        "1 slice sourdough bread",
+        "1/2 ripe avocado",
+        "1 egg",
+        "Salt, pepper, chili flakes"
+      ],
+      "steps": [
+        "Toast the bread.",
+        "Mash avocado and season.",
+        "Fry egg to desired doneness.",
+        "Assemble and sprinkle chili flakes."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lemon Herb Chicken",
+      "description": "Juicy chicken thighs with lemon and herbs.",
+      "image": "https://images.unsplash.com/photo-1604908554259-088645dd9d7f?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "high-protein"
+      ],
+      "time": "35 mins",
+      "servings": 4,
+      "ingredients": [
+        "4 chicken thighs",
+        "1 lemon, sliced",
+        "2 tbsp olive oil",
+        "1 tsp dried oregano",
+        "Salt and pepper"
+      ],
+      "steps": [
+        "Season chicken with herbs, salt, and pepper.",
+        "Sear in a hot pan until golden.",
+        "Add lemon slices and roast until cooked through.",
+        "Rest 5 minutes before serving."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Mediterranean Quinoa Bowl",
+      "description": "Fresh quinoa bowl with chickpeas and veggies.",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "lunch",
+        "vegetarian",
+        "healthy"
+      ],
+      "time": "25 mins",
+      "servings": 2,
+      "ingredients": [
+        "1 cup cooked quinoa",
+        "1/2 cup chickpeas",
+        "1/2 cucumber, diced",
+        "1/2 cup cherry tomatoes",
+        "2 tbsp feta",
+        "Olive oil and lemon"
+      ],
+      "steps": [
+        "Combine quinoa, chickpeas, and vegetables.",
+        "Drizzle with olive oil and lemon.",
+        "Top with feta and serve."
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Creamy Mushroom Risotto",
+      "description": "Slow-simmered risotto with mushrooms and parmesan.",
+      "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "comfort"
+      ],
+      "time": "45 mins",
+      "servings": 3,
+      "ingredients": [
+        "1 cup arborio rice",
+        "3 cups vegetable stock",
+        "1 cup mushrooms, sliced",
+        "1/4 cup parmesan",
+        "1 tbsp butter"
+      ],
+      "steps": [
+        "Sauté mushrooms and set aside.",
+        "Toast rice, add stock gradually while stirring.",
+        "Stir in butter and parmesan.",
+        "Top with mushrooms and serve."
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Berry Yogurt Parfait",
+      "description": "Layered yogurt, granola, and fresh berries.",
+      "image": "https://images.unsplash.com/photo-1495214783159-3503fd1b572d?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "breakfast",
+        "dessert",
+        "quick"
+      ],
+      "time": "10 mins",
+      "servings": 1,
+      "ingredients": [
+        "1 cup Greek yogurt",
+        "1/2 cup mixed berries",
+        "1/4 cup granola",
+        "1 tsp honey"
+      ],
+      "steps": [
+        "Layer yogurt, berries, and granola in a glass.",
+        "Drizzle honey on top.",
+        "Serve chilled."
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Spicy Shrimp Tacos",
+      "description": "Zesty shrimp with slaw in warm tortillas.",
+      "image": "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "seafood"
+      ],
+      "time": "20 mins",
+      "servings": 2,
+      "ingredients": [
+        "200g shrimp",
+        "1 tsp chili powder",
+        "1 cup cabbage slaw",
+        "4 small tortillas",
+        "Lime wedges"
+      ],
+      "steps": [
+        "Season and sauté shrimp.",
+        "Warm tortillas.",
+        "Assemble tacos with slaw and shrimp.",
+        "Squeeze lime and serve."
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Roasted Veggie Sheet Pan",
+      "description": "Colorful vegetables roasted with herbs.",
+      "image": "https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "vegetarian",
+        "easy"
+      ],
+      "time": "30 mins",
+      "servings": 4,
+      "ingredients": [
+        "2 cups mixed vegetables",
+        "2 tbsp olive oil",
+        "1 tsp Italian herbs",
+        "Salt and pepper"
+      ],
+      "steps": [
+        "Toss vegetables with oil and herbs.",
+        "Roast at 200C for 20-25 minutes.",
+        "Serve warm."
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Garlic Butter Salmon",
+      "description": "Pan-seared salmon with garlic butter glaze.",
+      "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "seafood",
+        "quick"
+      ],
+      "time": "20 mins",
+      "servings": 2,
+      "ingredients": [
+        "2 salmon fillets",
+        "2 tbsp butter",
+        "2 cloves garlic, minced",
+        "1 tsp lemon juice",
+        "Salt and pepper"
+      ],
+      "steps": [
+        "Season salmon and sear skin-side down.",
+        "Add butter and garlic to pan.",
+        "Baste salmon and finish with lemon."
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Chickpea Curry",
+      "description": "Warm curry with chickpeas and spinach.",
+      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "dinner",
+        "vegan"
+      ],
+      "time": "35 mins",
+      "servings": 3,
+      "ingredients": [
+        "1 can chickpeas",
+        "1 cup tomato puree",
+        "1 cup spinach",
+        "1 tbsp curry powder",
+        "1 tsp cumin"
+      ],
+      "steps": [
+        "Sauté spices, add tomato puree.",
+        "Add chickpeas and simmer.",
+        "Stir in spinach until wilted.",
+        "Serve with rice."
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Caprese Salad",
+      "description": "Tomato, mozzarella, and basil with balsamic.",
+      "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "salad",
+        "vegetarian",
+        "quick"
+      ],
+      "time": "10 mins",
+      "servings": 2,
+      "ingredients": [
+        "2 tomatoes, sliced",
+        "150g mozzarella",
+        "Fresh basil",
+        "Olive oil",
+        "Balsamic glaze"
+      ],
+      "steps": [
+        "Arrange tomato and mozzarella slices.",
+        "Top with basil.",
+        "Drizzle olive oil and balsamic."
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Banana Oat Smoothie",
+      "description": "Creamy smoothie with banana and oats.",
+      "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "drink",
+        "breakfast",
+        "quick"
+      ],
+      "time": "5 mins",
+      "servings": 1,
+      "ingredients": [
+        "1 banana",
+        "1/4 cup oats",
+        "1 cup milk",
+        "1 tsp honey",
+        "Ice cubes"
+      ],
+      "steps": [
+        "Blend all ingredients until smooth.",
+        "Pour into a glass and serve."
+      ]
+    }
+  ]
+}

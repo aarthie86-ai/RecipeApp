@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Recipe Studio logo">
+  <defs>
+    <linearGradient id="ring" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#6ac21d"/>
+      <stop offset="100%" stop-color="#5aaa19"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="#f5fbe9" stroke="url(#ring)" stroke-width="6"/>
+  <circle cx="60" cy="60" r="26" fill="#ffffff" stroke="#6ac21d" stroke-width="4"/>
+  <path d="M44 50c6-10 18-16 32-14-2 10-8 20-18 26-6 3-12 4-18 3 2-6 3-10 4-15z" fill="#6ac21d"/>
+  <path d="M52 74c12-4 22-12 28-24" fill="none" stroke="#5aaa19" stroke-width="4" stroke-linecap="round"/>
+  <path d="M36 74h48" stroke="#6ac21d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M36 82h48" stroke="#6ac21d" stroke-width="4" stroke-linecap="round"/>
+</svg>
